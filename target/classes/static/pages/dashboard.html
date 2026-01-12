@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Portfolio Dashboard</title>
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+    <header>
+        <h1>Welcome to Your Portfolio</h1>
+        <button id="logoutBtn">Logout</button>
+    </header>
+
+    <main>
+        <div class="card">
+            <h2>User Profile</h2>
+            <p><strong>Username:</strong> <span id="userName"></span></p>
+            <p><strong>Email:</strong> <span id="userEmail"></span></p>
+        </div>
+
+        <div class="card">
+            <h2>Projects</h2>
+            <ul id="projectsList">
+                <!-- Projects will be loaded here dynamically -->
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>Skills</h2>
+            <ul id="skillsList">
+                <!-- Skills will be loaded dynamically -->
+            </ul>
+        </div>
+    </main>
+
+    <script src="dashboard.js"></script>
+</body>
+</html>

@@ -1,0 +1,59 @@
+/* Center page background */
+body {
+  background: #f4f4f4;
+  font-family: Arial, sans-serif;
+}
+
+/* Center box */
+.auth-container {
+  width: 350px;
+  margin: 80px auto;
+  padding: 25px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+/* Heading */
+.auth-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+/* Input fields */
+.auth-form input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+}
+
+/* Button */
+.auth-form button {
+  width: 100%;
+  padding: 12px;
+  background: #0073ff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  margin-top: 10px;
+}
+
+/* Hover effect */
+.auth-form button:hover {
+  background: #005ad1;
+}
+/* Link styles */
+.auth-container .auth-link {
+  display: block;
+  text-align: center;
+  margin-top: 15px;
+  color: #0073ff;
+  text-decoration: none;
+  font-size: 14px;
+}
